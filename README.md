@@ -1,29 +1,5 @@
-# Hi, I'm Abhinav R 👋
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:293440,75:9daab7,100:0d1117&height=160&section=header&animation=fadeIn" alt="" /></p><h1 align="center">ABHINAV R</h1><p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=9DAAB7&center=true&vCenter=true&width=600&height=40&lines=AI+%26+Machine+Learning+Engineering;Data+Science+%7C+Forward-Deployed+%7C+Full-Stack+Development" alt="AI and machine learning engineering | Data science | Forward-deployed and full-stack development" /></p><p align="center">BCA · AI &amp; Machine Learning · Lovely Professional University · Class of 2028<br />Available for a six-month full-time internship from July 2027</p>
+<hr /><h3 align="center">01 / TOOLKIT</h3><p align="center"><b>AI / ML</b><br /><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" /><br /><img src="https://img.shields.io/badge/scikit--learn-293440?style=for-the-badge" alt="scikit-learn" /> <img src="https://img.shields.io/badge/XGBoost-293440?style=for-the-badge" alt="XGBoost" /><br /><sub>LLM APIs · RAG</sub></p><p align="center"><b>LANGUAGES</b><br /><img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts&theme=dark" alt="Python, Java, C, C++, JavaScript and TypeScript" /><br /><sub>SQL</sub></p><p align="center"><b>BUILD / DEPLOY</b><br /><img src="https://skillicons.dev/icons?i=fastapi,flask,react,postgres,docker,git,githubactions,aws&theme=dark" alt="FastAPI, Flask, React, PostgreSQL, Docker, Git, GitHub Actions and AWS" /><br /><sub>REST APIs · AWS EC2</sub></p>
+<hr /><h3 align="center">02 / SELECTED WORK</h3><p align="center"><a href="https://github.com/abhinavrenjithg-sys/Customer-Churn-Intelligence"><img src="https://img.shields.io/badge/Customer%20Churn%20Intelligence-293440?style=for-the-badge&logo=github&logoColor=9DAAB7" alt="Customer Churn Intelligence" /></a><br /><sub>Churn prediction API and dashboard · Python, FastAPI and scikit-learn</sub></p><p align="center"><a href="https://github.com/abhinavrenjithg-sys/ENCRYNX"><img src="https://img.shields.io/badge/ENCRYNX-293440?style=for-the-badge&logo=github&logoColor=9DAAB7" alt="ENCRYNX" /></a><br /><sub>Offline encrypted Bluetooth messaging for Android and Windows over a decentralized mesh</sub></p><p align="center"><a href="https://github.com/abhinavrenjithg-sys/CybeWatch-AI"><img src="https://img.shields.io/badge/CybeWatch%20AI-293440?style=for-the-badge&logo=github&logoColor=9DAAB7" alt="CybeWatch AI" /></a><br /><sub>Security threat detection · XGBoost, FastAPI, React and PostgreSQL</sub></p>
 
-**Software development · Backend · AI systems**
-
-I'm a BCA student specializing in AI & Machine Learning at Lovely Professional University, graduating in 2028. I build and test backend services and AI-powered applications with a focus on secure, well-tested software.
-
-I'm available for a six-month full-time internship from July 2027.
-
-## Selected work
-
-**[Customer Churn Intelligence](https://github.com/abhinavrenjithg-sys/Customer-Churn-Intelligence)** — A churn prediction API and dashboard built with Python, FastAPI and scikit-learn.
-
-**[ENCRYNX](https://github.com/abhinavrenjithg-sys/ENCRYNX)** — Offline encrypted Bluetooth messaging for Android and Windows over a decentralized mesh.
-
-**[CybeWatch AI](https://github.com/abhinavrenjithg-sys/CybeWatch-AI)** — A security threat-detection service using XGBoost, FastAPI, React and PostgreSQL.
-
-**[DevMind AI](https://github.com/abhinavrenjithg-sys/DevMind-AI-T) and [AgentOS AI](https://github.com/abhinavrenjithg-sys/AgentOS-AI)** — Code search and workflow automation with human approval.
-
-## Tools and interests
-
-**Languages:** Python, Java, C, C++, SQL, JavaScript and TypeScript
-
-**Backend and web:** FastAPI, Flask, React, REST APIs, PostgreSQL, Docker, GitHub Actions and AWS EC2
-
-**AI & ML:** scikit-learn, XGBoost, PyTorch, LLM APIs and RAG
-
-## Find me
-
-[Portfolio](https://abhinavr.com)
+<p align="center"><a href="https://github.com/abhinavrenjithg-sys/DevMind-AI-T"><img src="https://img.shields.io/badge/DevMind%20AI-293440?style=for-the-badge&logo=github&logoColor=9DAAB7" alt="DevMind AI" /></a> <a href="https://github.com/abhinavrenjithg-sys/AgentOS-AI"><img src="https://img.shields.io/badge/AgentOS%20AI-293440?style=for-the-badge&logo=github&logoColor=9DAAB7" alt="AgentOS AI" /></a><br /><sub>Code search and workflow automation with human approval</sub></p><hr /><h3 align="center">03 / CONTRIBUTIONS</h3><p align="center"><img src="https://ghchart.rshah.org/9daab7/abhinavrenjithg-sys" alt="Abhinav's GitHub contribution graph" /></p><hr /><h3 align="center">04 / CONNECT</h3><p align="center"><a href="https://abhinavr.com"><img src="https://img.shields.io/badge/PORTFOLIO-293440?style=for-the-badge&logo=googlechrome&logoColor=9DAAB7" alt="Portfolio" /></a></p><p align="center"><a href="https://abhinavr.com"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:293440,75:9daab7,100:0d1117&height=100&section=footer" alt="Visit my portfolio" /></a></p>
