@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/banner-mobile.svg" /><img width="100%" src="assets/banner.svg" alt="Abhinav R. AI and machine learning, data science, full-stack development. BCA student at Lovely Professional University, class of 2028. Open to a six-month full-time internship from July 2027." /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/banner-loop-mobile.svg" /><img width="100%" src="assets/banner-loop.svg" alt="Abhinav R. AI and machine learning, data science, full-stack development. BCA student at Lovely Professional University, class of 2028. Open to a six-month full-time internship from July 2027." /></picture></p>
 
 <p align="center"><a href="https://abhinavr.com"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/abhinavr-ai"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a> <a href="https://abhinavr.com/assets/Abhinav_R_CV.pdf"><img src="assets/btn-cv.svg" height="40" alt="Download CV" /></a></p>
 
